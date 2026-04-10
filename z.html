@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+       
+       const obj = {
+  name: "A",
+  show() {
+    setTimeout(this.log, 0);
+  },
+  log() {
+    console.log(this.name);
+  }
+};
+obj.show();
+
+    </script>
+</body>
+</html>
